@@ -1,6 +1,6 @@
 # Hi, I'm Ihfan Sholihin
 
-**Digital solutions: custom web and mobile apps, AI and blockchain integrations. Fast, scalable, reliable.**
+**Full-stack engineer with 3 years of experience shipping production software: Laravel, Go (Buffalo), Rust (Axum and Dioxus), plus AI and blockchain integrations.**
 
 [sumberdev.com](https://sumberdev.com) | [SumberDev on GitHub](https://github.com/SumberDev) | [Template demos](https://template-ui.sumberdev.com/)
 
@@ -8,7 +8,18 @@
 
 ## English
 
-I run **SumberDev**, a digital studio in Indonesia. I build custom web and mobile applications and integrate AI and blockchain into real products. Most of my production work is private client and company software, so this profile highlights what is public.
+I run **SumberDev**, a digital studio in Indonesia. For 3 years I have built custom web and mobile applications and integrated AI and blockchain into real products, several of them live in production today. Most of that work is private client and company software, so this profile highlights what is public.
+
+### Production stack
+
+| Area | What I use |
+|---|---|
+| Laravel / PHP | Large production platform behind sumberdev.com: payments, queues, WhatsApp, admin tools |
+| Go | Web apps on **Buffalo**, live in production |
+| Rust | Services on **Axum**, interfaces on **Dioxus**, live in production |
+| Front end | Svelte, React, Vue, Tailwind CSS, Three.js |
+| Integrations | Payment gateways, WhatsApp, AI APIs, blockchain |
+| Delivery | Linux servers, Nginx, systemd, CI, MySQL |
 
 ### What I am working on
 
@@ -25,22 +36,28 @@ I run **SumberDev**, a digital studio in Indonesia. I build custom web and mobil
 
 All templates: [github.com/SumberDev](https://github.com/SumberDev)
 
-### Tech I work with
-
-- Backend: PHP, Laravel, MySQL, Node.js
-- Front end: Svelte, React, Vue, Tailwind CSS, Three.js
-- Integrations: payment gateways, WhatsApp, AI APIs, blockchain
-- Delivery: Linux servers, Nginx, systemd, CI
-
 ### Work with me
 
-Need a website, a web app or an integration built? Visit [sumberdev.com](https://sumberdev.com).
+Need a website, a web app, a backend in Go or Rust, or an integration built? Visit [sumberdev.com](https://sumberdev.com).
 
 ---
 
 ## Bahasa Indonesia
 
-Saya menjalankan **SumberDev**, studio digital di Indonesia. Saya membuat aplikasi web dan mobile sesuai kebutuhan, serta mengintegrasikan AI dan blockchain ke produk nyata. Sebagian besar pekerjaan produksi saya adalah perangkat lunak privat milik klien dan perusahaan, jadi profil ini menampilkan yang bisa dibuka untuk publik.
+Insinyur full-stack dengan pengalaman 3 tahun membangun perangkat lunak produksi: Laravel, Go (Buffalo), Rust (Axum dan Dioxus), serta integrasi AI dan blockchain.
+
+Saya menjalankan **SumberDev**, studio digital di Indonesia. Selama 3 tahun saya membuat aplikasi web dan mobile sesuai kebutuhan dan mengintegrasikan AI serta blockchain ke produk nyata, beberapa di antaranya sudah live di produksi. Sebagian besar pekerjaan itu adalah perangkat lunak privat milik klien dan perusahaan, jadi profil ini menampilkan yang bisa dibuka untuk publik.
+
+### Stack produksi
+
+| Bidang | Yang saya pakai |
+|---|---|
+| Laravel / PHP | Platform produksi besar di balik sumberdev.com: pembayaran, antrean, WhatsApp, alat admin |
+| Go | Aplikasi web dengan **Buffalo**, live di produksi |
+| Rust | Layanan dengan **Axum**, antarmuka dengan **Dioxus**, live di produksi |
+| Front end | Svelte, React, Vue, Tailwind CSS, Three.js |
+| Integrasi | Payment gateway, WhatsApp, API AI, blockchain |
+| Operasional | Server Linux, Nginx, systemd, CI, MySQL |
 
 ### Yang sedang saya kerjakan
 
@@ -48,13 +65,6 @@ Saya menjalankan **SumberDev**, studio digital di Indonesia. Saya membuat aplika
 
 Daftar lengkap: [github.com/SumberDev](https://github.com/SumberDev)
 
-### Teknologi yang saya pakai
-
-- Backend: PHP, Laravel, MySQL, Node.js
-- Front end: Svelte, React, Vue, Tailwind CSS, Three.js
-- Integrasi: payment gateway, WhatsApp, API AI, blockchain
-- Operasional: server Linux, Nginx, systemd, CI
-
 ### Bekerja sama
 
-Butuh website, aplikasi web, atau integrasi? Kunjungi [sumberdev.com](https://sumberdev.com).
+Butuh website, aplikasi web, backend Go atau Rust, atau integrasi? Kunjungi [sumberdev.com](https://sumberdev.com).
