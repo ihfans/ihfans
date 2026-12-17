@@ -1,6 +1,6 @@
 # Hi, I'm Ihfan Sholihin
 
-**Full-stack engineer with 3 years of experience shipping production software: Laravel, Go (Buffalo), Rust (Axum and Dioxus), mobile apps in Flutter and Swift, plus AI and blockchain integrations.**
+**Full-stack engineer with 4 years of experience shipping production software: Laravel, Go (Buffalo), Rust (Axum and Dioxus), mobile apps in Flutter and Swift, plus AI and blockchain integrations.**
 
 [sumberdev.com](https://sumberdev.com) | [SumberDev on GitHub](https://github.com/SumberDev) | [Template demos](https://template-ui.sumberdev.com/)
 
@@ -8,7 +8,7 @@
 
 ## English
 
-I run **SumberDev**, a digital studio in Indonesia. For 3 years I have built custom web and mobile applications and integrated AI and blockchain into real products, several of them live in production today. Most of that work is private client and company software, so this profile highlights what is public.
+I run **SumberDev**, a digital studio in Indonesia. For 4 years I have built custom web and mobile applications and integrated AI and blockchain into real products, several of them live in production today. Most of that work is private client and company software, so this profile highlights what is public.
 
 ### Production stack
 
