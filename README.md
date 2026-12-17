@@ -45,9 +45,9 @@ Need a website, a web or mobile app (Flutter or Swift), a backend in Go or Rust,
 
 ## Bahasa Indonesia
 
-Insinyur full-stack dengan pengalaman 3 tahun membangun perangkat lunak produksi: Laravel, Go (Buffalo), Rust (Axum dan Dioxus), aplikasi mobile dengan Flutter dan Swift, serta integrasi AI dan blockchain.
+Insinyur full-stack dengan pengalaman 4 tahun membangun perangkat lunak produksi: Laravel, Go (Buffalo), Rust (Axum dan Dioxus), aplikasi mobile dengan Flutter dan Swift, serta integrasi AI dan blockchain.
 
-Saya menjalankan **SumberDev**, studio digital di Indonesia. Selama 3 tahun saya membuat aplikasi web dan mobile sesuai kebutuhan dan mengintegrasikan AI serta blockchain ke produk nyata, beberapa di antaranya sudah live di produksi. Sebagian besar pekerjaan itu adalah perangkat lunak privat milik klien dan perusahaan, jadi profil ini menampilkan yang bisa dibuka untuk publik.
+Saya menjalankan **SumberDev**, studio digital di Indonesia. Selama 4 tahun saya membuat aplikasi web dan mobile sesuai kebutuhan dan mengintegrasikan AI serta blockchain ke produk nyata, beberapa di antaranya sudah live di produksi. Sebagian besar pekerjaan itu adalah perangkat lunak privat milik klien dan perusahaan, jadi profil ini menampilkan yang bisa dibuka untuk publik.
 
 ### Stack produksi
 
