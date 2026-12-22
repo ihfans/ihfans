@@ -24,7 +24,21 @@ I run **SumberDev**, a digital studio in Indonesia. For 4 years I have built cus
 
 ### What I am working on
 
-[**SumberDev Templates**](https://github.com/SumberDev): ready-made website and admin dashboard templates for Indonesian small businesses (cafes, clinics, salons, gyms, workshops and more). Each one is a customer-facing business site plus a login screen and a dashboard, available in Svelte, React and Vue, with light and dark themes in Indonesian and English. Free editions are open to download.
+#### [AntTechGuardian](https://github.com/ihfans/AntTechGuardian)
+
+Open-source software supply chain security in a single Go binary. It scans project dependencies for known vulnerabilities and explains every finding: why it matters and what to do next. Risk is ranked with CISA KEV and EPSS data instead of raw CVSS alone, and it also covers malicious packages, CI/CD pipeline hardening, and SBOM/VEX output (SPDX, CycloneDX). Local-first, works offline, with Indonesian language support.
+
+`Go` `SCA` `SBOM` `VEX` `CVE` `supply chain security`
+
+#### [RustWa](https://github.com/ihfans/rustwa)
+
+Self-hosted WhatsApp gateway, CRM and broadcast platform written in Rust. Multi-tenant REST API, webhooks, contact management, scheduled broadcast campaigns and auto-reply, built for businesses that want to run their WhatsApp messaging on their own servers.
+
+`Rust` `WhatsApp API` `CRM` `multi-tenant` `webhooks`
+
+#### [SumberDev Templates](https://github.com/SumberDev)
+
+Ready-made website and admin dashboard templates for Indonesian small businesses (cafes, clinics, salons, gyms, workshops and more). Each one is a customer-facing business site plus a login screen and a dashboard, available in Svelte, React and Vue, with light and dark themes in Indonesian and English. Free editions are open to download.
 
 | Template | Live demo | Source |
 |---|---|---|
@@ -63,7 +77,21 @@ Saya menjalankan **SumberDev**, studio digital di Indonesia. Selama 4 tahun saya
 
 ### Yang sedang saya kerjakan
 
-[**SumberDev Templates**](https://github.com/SumberDev): template website dan dashboard admin siap pakai untuk UMKM Indonesia (kafe, klinik, salon, gym, bengkel, dan lainnya). Tiap template berisi website usaha untuk pelanggan ditambah halaman login dan dashboard, tersedia dalam Svelte, React, dan Vue, dengan tema terang dan gelap serta bahasa Indonesia dan Inggris. Edisi gratis bisa diunduh.
+#### [AntTechGuardian](https://github.com/ihfans/AntTechGuardian)
+
+Keamanan rantai pasok perangkat lunak (software supply chain) yang open-source, dalam satu binary Go. Memindai dependensi proyek untuk mencari kerentanan yang diketahui dan menjelaskan setiap temuan: kenapa penting dan apa langkah perbaikannya. Prioritas risiko memakai data CISA KEV dan EPSS, bukan hanya skor CVSS, serta mencakup deteksi paket berbahaya, pengamanan pipeline CI/CD, dan keluaran SBOM/VEX (SPDX, CycloneDX). Berjalan lokal, bisa offline, dan mendukung bahasa Indonesia.
+
+`Go` `SCA` `SBOM` `VEX` `CVE` `supply chain security`
+
+#### [RustWa](https://github.com/ihfans/rustwa)
+
+Gateway WhatsApp, CRM, dan platform broadcast yang di-host sendiri, ditulis dengan Rust. REST API multi-tenant, webhook, manajemen kontak, kampanye WA blast terjadwal, dan balasan otomatis, untuk bisnis yang ingin menjalankan pesan WhatsApp di server sendiri.
+
+`Rust` `WhatsApp API` `CRM` `multi-tenant` `webhook`
+
+#### [SumberDev Templates](https://github.com/SumberDev)
+
+Template website dan dashboard admin siap pakai untuk UMKM Indonesia (kafe, klinik, salon, gym, bengkel, dan lainnya). Tiap template berisi website usaha untuk pelanggan ditambah halaman login dan dashboard, tersedia dalam Svelte, React, dan Vue, dengan tema terang dan gelap serta bahasa Indonesia dan Inggris. Edisi gratis bisa diunduh.
 
 Daftar lengkap: [github.com/SumberDev](https://github.com/SumberDev)
 
