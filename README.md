@@ -1,6 +1,6 @@
 # Hi, I'm Ihfan Sholihin
 
-**Full-stack engineer with 4 years of experience shipping production software: Laravel, Go (Buffalo), Rust (Axum and Dioxus), mobile apps in Flutter and Swift, plus AI and blockchain integrations.**
+**I build and run production software end to end: web platforms, mobile apps, and AI and blockchain integrations. Laravel, Go, Rust, Flutter and Swift.**
 
 [sumberdev.com](https://sumberdev.com) | [SumberDev on GitHub](https://github.com/SumberDev) | [Template demos](https://template-ui.sumberdev.com/)
 
@@ -8,7 +8,9 @@
 
 ## English
 
-I run **SumberDev**, a digital studio in Indonesia. For 4 years I have built custom web and mobile applications and integrated AI and blockchain into real products, several of them live in production today. Most of that work is private client and company software, so this profile highlights what is public.
+I run **SumberDev**, a digital studio in Indonesia. We take products from first idea to live servers: payments, WhatsApp messaging, admin tools and mobile apps, with several running in production today.
+
+Most of that work is private client software, and my earlier projects live under a previous GitHub account. This profile is my home for public work since December 2026.
 
 ### Production stack
 
@@ -59,9 +61,11 @@ Need a website, a web or mobile app (Flutter or Swift), a backend in Go or Rust,
 
 ## Bahasa Indonesia
 
-Insinyur full-stack dengan pengalaman 4 tahun membangun perangkat lunak produksi: Laravel, Go (Buffalo), Rust (Axum dan Dioxus), aplikasi mobile dengan Flutter dan Swift, serta integrasi AI dan blockchain.
+Saya membangun dan menjalankan software production dari awal sampai akhir: platform web, aplikasi mobile, serta integrasi AI dan blockchain. Laravel, Go, Rust, Flutter, dan Swift.
 
-Saya menjalankan **SumberDev**, studio digital di Indonesia. Selama 4 tahun saya membuat aplikasi web dan mobile sesuai kebutuhan dan mengintegrasikan AI serta blockchain ke produk nyata, beberapa di antaranya sudah live di produksi. Sebagian besar pekerjaan itu adalah perangkat lunak privat milik klien dan perusahaan, jadi profil ini menampilkan yang bisa dibuka untuk publik.
+Saya menjalankan **SumberDev**, studio digital di Indonesia. Kami menggarap produk dari ide awal sampai live di server: pembayaran, WhatsApp, panel admin, dan aplikasi mobile. Beberapa di antaranya sudah berjalan di production.
+
+Sebagian besar berupa software privat milik klien, dan proyek saya sebelumnya ada di akun GitHub lama. Profil ini jadi rumah untuk karya publik saya sejak Desember 2026.
 
 ### Stack produksi
 
