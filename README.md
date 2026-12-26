@@ -1,6 +1,6 @@
 # Hi, I'm Ihfan Sholihin
 
-**I build and run production software end to end: web platforms, mobile apps, and AI and blockchain integrations. Laravel, Go, Rust, Flutter and Swift.**
+**I build and run production software end to end: web platforms, mobile apps, and AI and blockchain integrations. PHP (_Laravel_), Go, Rust, Flutter and Swift.**
 
 [sumberdev.com](https://sumberdev.com) | [SumberDev on GitHub](https://github.com/SumberDev) | [Template demos](https://template-ui.sumberdev.com/)
 
@@ -61,7 +61,7 @@ Need a website, a web or mobile app (Flutter or Swift), a backend in Go or Rust,
 
 ## Bahasa Indonesia
 
-Saya membangun dan menjalankan software production dari awal sampai akhir: platform web, aplikasi mobile, serta integrasi AI dan blockchain. Laravel, Go, Rust, Flutter, dan Swift.
+Saya membangun dan menjalankan software production dari awal sampai akhir: platform web, aplikasi mobile, serta integrasi AI dan blockchain. PHP (_Laravel_), Go, Rust, Flutter, dan Swift.
 
 Saya menjalankan **SumberDev**, studio digital di Indonesia. Kami menggarap produk dari ide awal sampai live di server: pembayaran, WhatsApp, panel admin, dan aplikasi mobile. Beberapa di antaranya sudah berjalan di production.
 
