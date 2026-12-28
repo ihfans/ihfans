@@ -33,7 +33,7 @@ Seiring berkembangnya proyek dan workflow, GitHub mulai menjadi bagian dari pros
 | **Swift** | SwiftUI | Aplikasi iOS native |
 
 **Integrasi:** payment gateway, WhatsApp, email, API AI, blockchain.\
-**Operasional:** server Linux, Nginx, systemd, CI, MySQL.
+**Operasional:** server Linux, Nginx, systemd, CI, MySQL, PostgreSQL.
 
 ### Yang sedang saya kerjakan
 

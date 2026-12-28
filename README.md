@@ -33,7 +33,7 @@ As my projects and workflow grew, GitHub became part of how I develop in mid-202
 | **Swift** | SwiftUI | Native iOS apps |
 
 **Integrations:** payment gateways, WhatsApp, email, AI APIs, blockchain.\
-**Operations:** Linux servers, Nginx, systemd, CI, MySQL.
+**Operations:** Linux servers, Nginx, systemd, CI, MySQL, PostgreSQL.
 
 ### What I am working on
 
