@@ -6,8 +6,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-    <img src="assets/stack-light.svg" width="100%" alt="Production software, end to end: data flows from secured infrastructure through services to the web platform, mobile app and PWA">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-wide-dark.svg">
+    <img src="assets/stack-wide-light.svg" width="100%" alt="Production software, end to end: data flows from secured infrastructure through services to the web platform, mobile app and PWA">
   </picture>
 </p>
 
