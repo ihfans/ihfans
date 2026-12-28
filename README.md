@@ -15,7 +15,7 @@
 
 ## English
 
-I run **SumberDev**, a digital studio in Indonesia. We take products from first idea to live servers: payments, WhatsApp messaging, admin tools and mobile apps, with several running in production today.
+**SumberDev** is where I turn ideas into working products: from the first sketch to a live server, with payments, WhatsApp, admin tools and mobile apps. Several of them are in production today.
 
 I started coding in late 2023. Not everything was committed back then; GitHub became part of how I work in 2024. Most of what I build today is private client software, and this profile holds the part I can share.
 
@@ -76,7 +76,7 @@ Need a website, a web or mobile app (Flutter or Swift), a backend in Go or Rust,
 
 Saya membangun dan menjalankan software production dari awal sampai akhir: platform web, aplikasi mobile, serta integrasi AI dan blockchain. PHP, Go, Rust, JavaScript, Dart, dan Swift.
 
-Saya menjalankan **SumberDev**, studio digital di Indonesia. Kami menggarap produk dari ide awal sampai live di server: pembayaran, WhatsApp, panel admin, dan aplikasi mobile. Beberapa di antaranya sudah berjalan di production.
+Semua itu saya wujudkan lewat **SumberDev**: dari gagasan pertama sampai benar-benar berjalan di server, lengkap dengan pembayaran, WhatsApp, panel admin, dan aplikasi mobile. Sebagian sudah dipakai di production.
 
 Saya mulai ngoding di akhir 2023. Waktu itu belum semuanya di-commit, baru sejak 2024 GitHub jadi bagian dari cara kerja saya. Sebagian besar yang saya bangun sekarang adalah software privat milik klien, dan profil ini berisi bagian yang bisa saya bagikan.
 
