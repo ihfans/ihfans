@@ -1,13 +1,13 @@
 # Hi, I'm Ihfan Sholihin
 
-**I build and run production software end to end: web platforms, mobile apps, and AI and blockchain integrations. PHP (_Laravel_), Go, Rust, Flutter and Swift.**
+**I build and run production software end to end: web platforms, mobile apps, and AI and blockchain integrations. PHP (_Laravel_), Go, Rust, JavaScript, Dart (_Flutter_) and Swift.**
 
 [sumberdev.com](https://sumberdev.com) | [SumberDev on GitHub](https://github.com/SumberDev) | [Template demos](https://template-ui.sumberdev.com/)
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-hero-dark.svg">
-    <img src="assets/stack-hero-light.svg" width="100%" alt="Production software, end to end: data flows from secured infrastructure through services to the web platform, mobile app and PWA">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-main-dark.svg">
+    <img src="assets/stack-main-light.svg" width="100%" alt="Production software, end to end: data flows from secured infrastructure through services to the web platform, mobile app and PWA">
   </picture>
 </p>
 
@@ -27,7 +27,7 @@ I started coding in late 2023. Not everything was committed back then; GitHub be
 | Go | Web apps on **Buffalo**, live in production |
 | Rust | Services on **Axum**, interfaces on **Dioxus**, live in production |
 | Mobile | Cross-platform apps in **Flutter**, native iOS apps in **Swift** |
-| Front end | Svelte, React, Vue, Tailwind CSS, Three.js |
+| Front end | **JavaScript** with Svelte, React, Vue, Tailwind CSS, Three.js |
 | Integrations | Payment gateways, WhatsApp, AI APIs, blockchain |
 | Delivery | Linux servers, Nginx, systemd, CI, MySQL |
 
@@ -74,7 +74,7 @@ Need a website, a web or mobile app (Flutter or Swift), a backend in Go or Rust,
 
 ## Bahasa Indonesia
 
-Saya membangun dan menjalankan software production dari awal sampai akhir: platform web, aplikasi mobile, serta integrasi AI dan blockchain. PHP (_Laravel_), Go, Rust, Flutter, dan Swift.
+Saya membangun dan menjalankan software production dari awal sampai akhir: platform web, aplikasi mobile, serta integrasi AI dan blockchain. PHP (_Laravel_), Go, Rust, JavaScript, Dart (_Flutter_), dan Swift.
 
 Saya menjalankan **SumberDev**, studio digital di Indonesia. Kami menggarap produk dari ide awal sampai live di server: pembayaran, WhatsApp, panel admin, dan aplikasi mobile. Beberapa di antaranya sudah berjalan di production.
 
@@ -88,7 +88,7 @@ Saya mulai ngoding di akhir 2023. Waktu itu belum semuanya di-commit, baru sejak
 | Go | Aplikasi web dengan **Buffalo**, live di produksi |
 | Rust | Layanan dengan **Axum**, antarmuka dengan **Dioxus**, live di produksi |
 | Mobile | Aplikasi lintas platform dengan **Flutter**, aplikasi iOS native dengan **Swift** |
-| Front end | Svelte, React, Vue, Tailwind CSS, Three.js |
+| Front end | **JavaScript** dengan Svelte, React, Vue, Tailwind CSS, Three.js |
 | Integrasi | Payment gateway, WhatsApp, API AI, blockchain |
 | Operasional | Server Linux, Nginx, systemd, CI, MySQL |
 
