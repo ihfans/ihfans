@@ -4,13 +4,20 @@
 
 [sumberdev.com](https://sumberdev.com) | [SumberDev on GitHub](https://github.com/SumberDev) | [Template demos](https://template-ui.sumberdev.com/)
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+    <img src="assets/stack-light.svg" width="100%" alt="Production software, end to end: data flows from secured infrastructure through services to the web platform, mobile app and PWA">
+  </picture>
+</p>
+
 ---
 
 ## English
 
 I run **SumberDev**, a digital studio in Indonesia. We take products from first idea to live servers: payments, WhatsApp messaging, admin tools and mobile apps, with several running in production today.
 
-Most of that work is private client software, and my earlier projects live under a previous GitHub account. This profile is my home for public work since December 2026.
+I started coding in late 2023. Not everything was committed back then; GitHub became part of how I work in 2024. Most of what I build today is private client software, and this profile holds the part I can share.
 
 ### Production stack
 
@@ -53,6 +60,12 @@ Ready-made website and admin dashboard templates for Indonesian small businesses
 
 All templates: [github.com/SumberDev](https://github.com/SumberDev)
 
+### Free web tools
+
+Small browser apps from my early days, still online. Try them directly:
+
+[Invoice](https://sumberdev.github.io/tool-invoice-generator-v1/) · [QR](https://sumberdev.github.io/tool-qr-v1/) · [HPP](https://sumberdev.github.io/tool-kalkulator-hpp-v1/) · [PDF Scanner](https://sumberdev.github.io/tool-scanner-pdf/) · [Image to Text](https://sumberdev.github.io/tool-image-to-teks/) · [Audio to Text](https://sumberdev.github.io/tool-audio-to-teks-v1/) · [Document Summarizer](https://sumberdev.github.io/tool-document-summarizer/) · [Form to PDF](https://sumberdev.github.io/tool-form-pengajuan-v1/) · [Certificate](https://sumberdev.github.io/tool-sertifikat-v1/)
+
 ### Work with me
 
 Need a website, a web or mobile app (Flutter or Swift), a backend in Go or Rust, or an integration built? Visit [sumberdev.com](https://sumberdev.com).
@@ -65,7 +78,7 @@ Saya membangun dan menjalankan software production dari awal sampai akhir: platf
 
 Saya menjalankan **SumberDev**, studio digital di Indonesia. Kami menggarap produk dari ide awal sampai live di server: pembayaran, WhatsApp, panel admin, dan aplikasi mobile. Beberapa di antaranya sudah berjalan di production.
 
-Sebagian besar berupa software privat milik klien, dan proyek saya sebelumnya ada di akun GitHub lama. Profil ini jadi rumah untuk karya publik saya sejak Desember 2026.
+Saya mulai ngoding di akhir 2023. Waktu itu belum semuanya di-commit, baru sejak 2024 GitHub jadi bagian dari cara kerja saya. Sebagian besar yang saya bangun sekarang adalah software privat milik klien, dan profil ini berisi bagian yang bisa saya bagikan.
 
 ### Stack produksi
 
@@ -98,6 +111,12 @@ Gateway WhatsApp, CRM, dan platform broadcast yang di-host sendiri, ditulis deng
 Template website dan dashboard admin siap pakai untuk UMKM Indonesia (kafe, klinik, salon, gym, bengkel, dan lainnya). Tiap template berisi website usaha untuk pelanggan ditambah halaman login dan dashboard, tersedia dalam Svelte, React, dan Vue, dengan tema terang dan gelap serta bahasa Indonesia dan Inggris. Edisi gratis bisa diunduh.
 
 Daftar lengkap: [github.com/SumberDev](https://github.com/SumberDev)
+
+### Tool web gratis
+
+Aplikasi kecil di browser dari masa awal saya, masih online. Bisa langsung dicoba:
+
+[Invoice](https://sumberdev.github.io/tool-invoice-generator-v1/) · [QR](https://sumberdev.github.io/tool-qr-v1/) · [HPP](https://sumberdev.github.io/tool-kalkulator-hpp-v1/) · [PDF Scanner](https://sumberdev.github.io/tool-scanner-pdf/) · [Image to Text](https://sumberdev.github.io/tool-image-to-teks/) · [Audio to Text](https://sumberdev.github.io/tool-audio-to-teks-v1/) · [Document Summarizer](https://sumberdev.github.io/tool-document-summarizer/) · [Form to PDF](https://sumberdev.github.io/tool-form-pengajuan-v1/) · [Certificate](https://sumberdev.github.io/tool-sertifikat-v1/)
 
 ### Bekerja sama
 
