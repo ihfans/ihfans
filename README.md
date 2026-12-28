@@ -15,21 +15,27 @@
 
 ## English
 
-**SumberDev** is where I turn ideas into working products: from the first sketch to a live server, with payment and WhatsApp integrations, admin panels, mobile apps and more. Several of them are in production today.
+I build and run production software end to end: web platforms, mobile apps, and AI and blockchain integrations.
 
-I started coding in late 2023. Not everything was committed back then; GitHub became part of how I work in 2024. Most of what I build today is private client software, and this profile holds the part I can share.
+I work in PHP, Go, Rust, JavaScript, Dart and Swift, with modern frameworks and tools such as Laravel, React, Flutter and SwiftUI.
+
+It all comes together at **SumberDev**, from the first idea through development to deployment on the server: payment integrations, third-party notifications (WhatsApp, email), admin panels and supporting features that are in active use in production.
+
+As my projects and workflow grew, GitHub became part of how I develop in mid-2024. Most of my work is private client software, so this profile only shows what I can publish.
 
 ### Production stack
 
-| Area | What I use |
-|---|---|
-| Laravel / PHP | Large production platform behind sumberdev.com: payments, queues, WhatsApp, admin tools |
-| Go | Web apps on **Buffalo**, live in production |
-| Rust | Services on **Axum**, interfaces on **Dioxus**, live in production |
-| Mobile | Cross-platform apps in **Flutter**, native iOS apps in **Swift** |
-| Front end | **JavaScript** with Svelte, React, Vue, Tailwind CSS, Three.js |
-| Integrations | Payment gateways, WhatsApp, AI APIs, blockchain |
-| Delivery | Linux servers, Nginx, systemd, CI, MySQL |
+| Language | Frameworks and tools | Good fit for |
+|---|---|---|
+| **PHP** | Laravel | ERP, CRM, marketplaces, admin panels |
+| **Go** | Buffalo | Attendance apps, APIs, internal systems |
+| **Rust** | Axum, Dioxus | WhatsApp gateways, high-performance services |
+| **JavaScript** | React, Svelte, Vue, Tailwind CSS, Three.js | Dashboards, landing pages, PWAs, 3D visuals |
+| **Dart** | Flutter | Android and iOS apps: point of sale, customer loyalty |
+| **Swift** | SwiftUI | Native iOS apps |
+
+**Integrations:** payment gateways, WhatsApp, email, AI APIs, blockchain.\
+**Operations:** Linux servers, Nginx, systemd, CI, MySQL.
 
 ### What I am working on
 
@@ -74,23 +80,27 @@ Need a website, a web or mobile app (Flutter or Swift), a backend in Go or Rust,
 
 ## Bahasa Indonesia
 
-Saya membangun dan mengelola software production end-to-end, mencakup platform web, aplikasi mobile, serta integrasi AI dan blockchain. Menggunakan PHP, Go, Rust, JavaScript, Dart, dan Swift, dengan dukungan framework dan teknologi modern seperti Laravel, React, Flutter, dan SwiftUI.
+Saya membangun dan mengelola software production end-to-end, mencakup platform web, aplikasi mobile, serta integrasi AI dan blockchain.
 
-Semua itu saya wujudkan lewat **SumberDev**: dari gagasan pertama sampai benar-benar berjalan di server, lengkap dengan integrasi pembayaran dan WhatsApp, panel admin, aplikasi mobile, dan lainnya. Sebagian sudah dipakai di production.
+Menggunakan PHP, Go, Rust, JavaScript, Dart, dan Swift, dengan dukungan framework dan teknologi modern seperti Laravel, React, Flutter, dan SwiftUI.
 
-Saya mulai ngoding di akhir 2023. Waktu itu belum semuanya di-commit, baru sejak 2024 GitHub jadi bagian dari cara kerja saya. Sebagian besar yang saya bangun sekarang adalah software privat milik klien, dan profil ini berisi bagian yang bisa saya bagikan.
+Semua itu saya wujudkan melalui **SumberDev**, mulai dari gagasan, pengembangan, hingga implementasi di server. Mencakup integrasi pembayaran, notifikasi pihak ketiga (WhatsApp, email), panel administrasi, dan pendukung lainnya yang sudah digunakan secara aktif di lingkungan production.
+
+Seiring berkembangnya proyek dan workflow, GitHub mulai menjadi bagian dari proses pengembangan sejak pertengahan 2024. Sebagian besar proyek yang saya kerjakan merupakan software privat milik klien, sehingga profil ini hanya menampilkan karya yang dapat saya publikasikan.
 
 ### Stack produksi
 
-| Bidang | Yang saya pakai |
-|---|---|
-| Laravel / PHP | Platform produksi besar di balik sumberdev.com: pembayaran, antrean, WhatsApp, alat admin |
-| Go | Aplikasi web dengan **Buffalo**, live di produksi |
-| Rust | Layanan dengan **Axum**, antarmuka dengan **Dioxus**, live di produksi |
-| Mobile | Aplikasi lintas platform dengan **Flutter**, aplikasi iOS native dengan **Swift** |
-| Front end | **JavaScript** dengan Svelte, React, Vue, Tailwind CSS, Three.js |
-| Integrasi | Payment gateway, WhatsApp, API AI, blockchain |
-| Operasional | Server Linux, Nginx, systemd, CI, MySQL |
+| Bahasa | Framework dan teknologi | Cocok untuk |
+|---|---|---|
+| **PHP** | Laravel | ERP, CRM, marketplace, panel admin |
+| **Go** | Buffalo | Absensi, API, sistem internal |
+| **Rust** | Axum, Dioxus | Gateway WhatsApp, layanan berperforma tinggi |
+| **JavaScript** | React, Svelte, Vue, Tailwind CSS, Three.js | Dashboard, landing page, PWA, visual 3D |
+| **Dart** | Flutter | Aplikasi Android dan iOS: kasir, loyalitas pelanggan |
+| **Swift** | SwiftUI | Aplikasi iOS native |
+
+**Integrasi:** payment gateway, WhatsApp, email, API AI, blockchain.\
+**Operasional:** server Linux, Nginx, systemd, CI, MySQL.
 
 ### Yang sedang saya kerjakan
 
