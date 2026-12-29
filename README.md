@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack-main-dark.svg">
-    <img src="assets/stack-main-light.svg" width="100%" alt="Production software, end to end: data flows from secured infrastructure through services to the web platform, mobile app and PWA">
+    <img src="assets/stack-main-day.svg" width="100%" alt="Production software, end to end: data flows from secured infrastructure through services to the web platform, mobile app and PWA">
   </picture>
 </p>
 

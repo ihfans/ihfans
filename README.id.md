@@ -9,7 +9,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack-id-dark.svg">
-    <img src="assets/stack-id-light.svg" width="100%" alt="Software production end-to-end: data mengalir dari infrastruktur yang aman, lewat layanan, ke platform web, aplikasi mobile, dan PWA">
+    <img src="assets/stack-id-day.svg" width="100%" alt="Software production end-to-end: data mengalir dari infrastruktur yang aman, lewat layanan, ke platform web, aplikasi mobile, dan PWA">
   </picture>
 </p>
 
